@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zhang Chen（张辰）— 投资人 | AI · 机器人 · 智能硬件</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:       #080c14;
+      --bg2:      #0e1422;
+      --bg3:      #131b2e;
+      --border:   rgba(255,255,255,0.07);
+      --accent:   #3b8bff;
+      --accent2:  #7c3aed;
+      --gold:     #f0b429;
+      --text:     #e8edf5;
+      --muted:    #6b7ea0;
+      --card:     rgba(255,255,255,0.04);
+      --card-h:   rgba(59,139,255,0.08);
+      --glow:     0 0 40px rgba(59,139,255,0.15);
+      --r:        12px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', 'PingFang SC', 'Helvetica Neue', sans-serif;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* ─── Animated background grid ─── */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(59,139,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(59,139,255,0.03) 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* ─── NAV ─── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 6vw;
+      height: 64px;
+      background: rgba(8,12,20,0.85);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-logo {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: 0.02em;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .nav-logo span { color: var(--accent); }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      transition: color .2s;
+    }
+    .nav-links a:hover { color: var(--text); }
+
+    .nav-cta {
+      padding: 8px 20px;
+      background: var(--accent);
+      color: #fff !important;
+      border-radius: 6px;
+      font-size: 0.8rem !important;
+      font-weight: 600 !important;
+      transition: opacity .2s !important;
+    }
+    .nav-cta:hover { opacity: 0.85; color: #fff !important; }
+
+    /* ─── SECTIONS ─── */
+    section {
+      position: relative;
+      z-index: 1;
+      padding: 100px 6vw;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* ─── HERO ─── */
+    #hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: 64px;
+      max-width: 100%;
+      padding-left: 6vw;
+      padding-right: 6vw;
+    }
+
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .hero-photo-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .hero-photo {
+      width: 320px;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 20px;
+      border: 2px solid rgba(59,139,255,0.2);
+      box-shadow:
+        0 4px 30px rgba(0,0,0,0.5),
+        0 0 60px rgba(59,139,255,0.12);
+      transition: transform 0.5s ease, box-shadow 0.5s ease;
+    }
+
+    .hero-photo:hover {
+      transform: scale(1.02);
+      box-shadow:
+        0 8px 40px rgba(0,0,0,0.6),
+        0 0 80px rgba(59,139,255,0.2);
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border: 1px solid rgba(59,139,255,0.35);
+      border-radius: 100px;
+      font-size: 0.75rem;
+      color: var(--accent);
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      margin-bottom: 24px;
+      background: rgba(59,139,255,0.06);
+    }
+
+    .hero-badge::before {
+      content: '';
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+
+    .hero-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2.4rem, 4vw, 3.6rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+    }
+
+    .hero-title .name {
+      background: linear-gradient(135deg, #fff 30%, var(--accent) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-title .role {
+      display: block;
+      font-size: 0.9em;
+      color: var(--muted);
+      font-weight: 400;
+      margin-top: 8px;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .hero-desc {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 480px;
+      margin-bottom: 36px;
+      line-height: 1.8;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      padding: 13px 28px;
+      background: var(--accent);
+      color: #fff;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: all .2s;
+      box-shadow: 0 0 20px rgba(59,139,255,0.3);
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 4px 30px rgba(59,139,255,0.5); }
+
+    .btn-outline {
+      padding: 13px 28px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.9rem;
+      transition: all .2s;
+      background: var(--card);
+    }
+    .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--border);
+      border-radius: var(--r);
+      overflow: hidden;
+    }
+
+    .stat-item {
+      background: var(--bg2);
+      padding: 28px 20px;
+      text-align: center;
+      transition: background .2s;
+    }
+    .stat-item:hover { background: var(--bg3); }
+
+    .stat-num {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--accent);
+      display: block;
+      line-height: 1;
+    }
+
+    .stat-label {
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 8px;
+      display: block;
+      letter-spacing: 0.04em;
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+
+    .tag {
+      padding: 6px 14px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    /* ─── SECTION HEADER ─── */
+    .section-header {
+      margin-bottom: 56px;
+    }
+
+    .section-label {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .section-desc {
+      color: var(--muted);
+      font-size: 1rem;
+      margin-top: 12px;
+      max-width: 560px;
+    }
+
+    /* ─── TIMELINE (Experience) ─── */
+    .timeline {
+      position: relative;
+      padding-left: 0;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 28px; top: 0; bottom: 0;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--accent), var(--accent2) 60%, rgba(255,255,255,0.06) 100%);
+      border-radius: 1px;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 24px;
+      padding-left: 64px;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: 20px; top: 24px;
+      width: 14px; height: 14px;
+      border-radius: 50%;
+      background: var(--bg);
+      border: 3px solid var(--accent);
+      box-shadow: 0 0 16px rgba(59,139,255,0.4), 0 0 4px rgba(59,139,255,0.6);
+      z-index: 2;
+    }
+
+    .timeline-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px 28px;
+      transition: all .3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .timeline-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 3px; height: 100%;
+      background: linear-gradient(to bottom, var(--accent), var(--accent2));
+      opacity: 0;
+      transition: opacity .3s ease;
+      border-radius: 3px 0 0 3px;
+    }
+
+    .timeline-item:hover .timeline-card {
+      border-color: rgba(59,139,255,0.2);
+      background: var(--card-h);
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    }
+
+    .timeline-item:hover .timeline-card::before { opacity: 1; }
+
+    .timeline-item:hover .timeline-dot {
+      box-shadow: 0 0 20px rgba(59,139,255,0.6), 0 0 8px rgba(59,139,255,0.8);
+      transform: scale(1.15);
+    }
+
+    .timeline-dot { transition: transform .3s ease, box-shadow .3s ease; }
+
+    /* Education variant */
+    .timeline-item.edu .timeline-dot {
+      border-color: var(--gold);
+      box-shadow: 0 0 16px rgba(240,180,41,0.4), 0 0 4px rgba(240,180,41,0.6);
+    }
+    .timeline-item.edu:hover .timeline-dot {
+      border-color: var(--gold);
+      box-shadow: 0 0 20px rgba(240,180,41,0.6), 0 0 8px rgba(240,180,41,0.8);
+    }
+    .timeline-item.edu .timeline-card::before {
+      background: linear-gradient(to bottom, var(--gold), rgba(240,180,41,0.5));
+    }
+
+    .timeline-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 6px;
+      flex-wrap: wrap;
+    }
+
+    .timeline-date {
+      font-size: 0.73rem;
+      color: var(--accent);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .timeline-item.edu .timeline-date { color: var(--gold); }
+
+    .timeline-role {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .timeline-org {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .timeline-desc {
+      color: rgba(200,210,230,0.82);
+      font-size: 0.9rem;
+      line-height: 1.8;
+    }
+
+    .timeline-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    /* edu separator */
+    .timeline-edu-sep {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin: 36px 0 24px 64px;
+      padding-left: 0;
+    }
+    .timeline-edu-sep-line {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(240,180,41,0.25), transparent);
+    }
+    .timeline-edu-sep-text {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold);
+      white-space: nowrap;
+    }
+
+    /* ─── PORTFOLIO GRID ─── */
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 20px;
+    }
+
+    .portfolio-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      padding: 28px;
+      transition: all .3s;
+      cursor: default;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .portfolio-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      opacity: 0;
+      transition: opacity .3s;
+    }
+
+    .portfolio-card:hover {
+      background: var(--card-h);
+      border-color: rgba(59,139,255,0.25);
+      transform: translateY(-4px);
+      box-shadow: var(--glow);
+    }
+
+    .portfolio-card:hover::before { opacity: 1; }
+
+    .card-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+
+    .card-icon {
+      width: 44px; height: 44px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      background: rgba(59,139,255,0.1);
+      border: 1px solid rgba(59,139,255,0.2);
+    }
+
+    .card-stage {
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .stage-seed { background: rgba(240,180,41,0.12); color: var(--gold); border: 1px solid rgba(240,180,41,0.2); }
+    .stage-a { background: rgba(59,139,255,0.12); color: var(--accent); border: 1px solid rgba(59,139,255,0.2); }
+    .stage-b { background: rgba(124,58,237,0.12); color: #a78bfa; border: 1px solid rgba(124,58,237,0.2); }
+    .stage-exit { background: rgba(16,185,129,0.12); color: #34d399; border: 1px solid rgba(16,185,129,0.2); }
+
+    .card-name {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .card-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.65;
+      margin-bottom: 16px;
+    }
+
+    .card-meta {
+      display: flex;
+      gap: 16px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .card-meta span { display: flex; align-items: center; gap: 5px; }
+
+    /* ─── INSIGHTS GRID ─── */
+    .insights-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 20px;
+    }
+
+    .insight-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      padding: 32px;
+      transition: all .3s;
+    }
+
+    .insight-card:hover {
+      background: var(--card-h);
+      border-color: rgba(59,139,255,0.2);
+    }
+
+    .insight-category {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+
+    .insight-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+      line-height: 1.4;
+    }
+
+    .insight-text {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+
+    .insight-footer {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .insight-date {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .insight-read {
+      font-size: 0.78rem;
+      color: var(--accent);
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    /* ─── STRATEGY (Thesis) ─── */
+    .thesis-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .thesis-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      padding: 28px;
+      transition: all .3s;
+    }
+
+    .thesis-card:hover {
+      background: var(--card-h);
+      border-color: rgba(59,139,255,0.2);
+      transform: translateY(-2px);
+    }
+
+    .thesis-num {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 2rem;
+      font-weight: 800;
+      color: rgba(59,139,255,0.18);
+      line-height: 1;
+      margin-bottom: 16px;
+    }
+
+    .thesis-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    .thesis-text {
+      font-size: 0.87rem;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+
+    /* ─── QUOTE ─── */
+    .quote-block {
+      background: var(--bg2);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 var(--r) var(--r) 0;
+      padding: 32px 40px;
+      margin: 48px 0;
+    }
+
+    .quote-text {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.2rem;
+      line-height: 1.7;
+      color: var(--text);
+      font-style: italic;
+    }
+
+    .quote-author {
+      margin-top: 16px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* ─── CONTACT ─── */
+    #contact {
+      text-align: center;
+    }
+
+    .contact-inner {
+      background: linear-gradient(135deg, rgba(59,139,255,0.08) 0%, rgba(124,58,237,0.08) 100%);
+      border: 1px solid rgba(59,139,255,0.15);
+      border-radius: 20px;
+      padding: 72px 48px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .contact-inner::after {
+      content: '';
+      position: absolute;
+      width: 300px; height: 300px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(59,139,255,0.12), transparent 70%);
+      top: -100px; right: -100px;
+      pointer-events: none;
+    }
+
+    .contact-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .contact-desc {
+      color: var(--muted);
+      font-size: 1rem;
+      margin-bottom: 36px;
+      max-width: 480px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .contact-links {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .contact-link {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 500;
+      transition: all .2s;
+    }
+
+    .contact-link:hover {
+      background: var(--card-h);
+      border-color: rgba(59,139,255,0.3);
+      transform: translateY(-2px);
+    }
+
+    /* ─── FOOTER ─── */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 6vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: var(--muted);
+      font-size: 0.8rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ─── SCROLL ANIMATIONS ─── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .6s ease, transform .6s ease;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 768px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 48px; }
+      .hero-stats { grid-template-columns: repeat(3, 1fr); }
+      .hero-photo { width: 220px; height: 280px; }
+      nav { padding: 0 4vw; }
+      section { padding: 80px 4vw; }
+      .nav-links { display: none; }
+      .timeline-item { padding-left: 48px; }
+      .timeline::before { left: 18px; }
+      .timeline-dot { left: 12px; top: 20px; width: 12px; height: 12px; }
+      .timeline-card { padding: 18px 20px; }
+      .timeline-edu-sep { margin-left: 48px; padding-left: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a class="nav-logo" href="#hero">Zhang <span>Chen</span>（张辰）</a>
+    <ul class="nav-links">
+      <li><a href="#about">关于我</a></li>
+      <li><a href="#portfolio">投资案例</a></li>
+      <li><a href="#contact" class="nav-cta">联系我</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <div id="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-badge">成为资本（Chengwei Capital）执行董事，AI 孵化器 CIO</div>
+        <h1 class="hero-title">
+          <span class="name">Chris Zhang</span>
+          <span class="role">关注 AI · 机器人 · 智能硬件投资与孵化</span>
+        </h1>
+        <p class="hero-desc">
+          清华大学本科，斯坦福大学硕士。8 年 PE/VC 投资经验。
+          投资 portfolio 包括 <strong>MiniMax</strong>、<strong>长亭科技</strong>、
+          <strong>Feeling AI</strong>、<strong>趋境科技</strong>、<strong>灵宇宙</strong>、<strong>Xlean</strong> 等。
+        </p>
+        <div class="hero-actions">
+          <a href="#portfolio" class="btn-primary">查看投资案例</a>
+          <a href="#contact" class="btn-outline">探讨合作机会</a>
+        </div>
+        <div class="hero-tags">
+          <span class="tag">🧠 大模型 / LLM</span>
+          <span class="tag">🤖 具身智能</span>
+          <span class="tag">🌍 世界模型</span>
+          <span class="tag">📡 AI 硬件</span>
+          <span class="tag">💡 AI 应用</span>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <img src="profile.jpg" alt="Zhang Chen（张辰）" class="hero-photo" />
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT / EXPERIENCE -->
+  <section id="about">
+    <div class="section-header fade-up">
+      <span class="section-label">个人经历</span>
+      <h2 class="section-title">C Engine · AI 孵化器 CIO<br/><span style="font-size:0.55em;font-weight:400;opacity:0.6;margin-top:12px;display:inline-block;">投资+孵化，持续探索AI投资新范式</span></h2>
+      <p class="section-desc">Supported by Chengwei Capital &amp; TTC</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item fade-up">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-top">
+            <div class="timeline-date">2026 — 至今</div>
+            <div class="timeline-role">执行董事 · AI 孵化器 CIO</div>
+          </div>
+          <div class="timeline-org">成为资本（Chengwei Capital） | 上海，中国</div>
+          <p class="timeline-desc">
+            负责 AI 领域的投资与孵化，担任 AI 孵化器 CIO。陪伴创业者从 <strong>-1 到 0（孵化）</strong>、
+            <strong>0 到 1（早期投资）</strong>、<strong>1 到 100（成长期投资）</strong>。
+            做创业者最值得信赖的合伙人，陪伴创业者一起，把一个写在纸上的想法，变成一个真正能改变世界的技术。
+          </p>
+          <div class="timeline-tags">
+            <span class="tag">AI 投资</span>
+            <span class="tag">企业孵化</span>
+            <span class="tag">全阶段陪伴</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item fade-up">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <div class="timeline-top">
+            <div class="timeline-date">2017 — 2026</div>
+            <div class="timeline-role">投资总监 / 副总裁</div>
+          </div>
+          <div class="timeline-org">国方创新 · 涌铧投资 | 上海，中国</div>
+          <p class="timeline-desc">
+            先后在涌铧投资、国方创新担任副总裁/投资总监，负责 AI、SaaS、智能制造领域的投资。
+          </p>
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div class="timeline-edu-sep fade-up">
+        <span class="timeline-edu-sep-text">教育背景</span>
+        <span class="timeline-edu-sep-line"></span>
+      </div>
+
+      <div class="timeline-item edu fade-up">
+        <div class="timeline-dot" style="border-color:var(--gold);box-shadow:0 0 16px rgba(240,180,41,0.4),0 0 4px rgba(240,180,41,0.6);"></div>
+        <div class="timeline-card">
+          <div class="timeline-top">
+            <div class="timeline-date">2015.9 – 2017.4</div>
+            <div class="timeline-role">斯坦福大学 · 土木环境工程系</div>
+          </div>
+          <div class="timeline-org">大气与能源工程 硕士 | 加利福尼亚州，美国</div>
+          <p class="timeline-desc">
+            研究方向聚焦能源系统优化与可再生能源政策建模。
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item edu fade-up">
+        <div class="timeline-dot" style="border-color:var(--gold);box-shadow:0 0 16px rgba(240,180,41,0.4),0 0 4px rgba(240,180,41,0.6);"></div>
+        <div class="timeline-card">
+          <div class="timeline-top">
+            <div class="timeline-date">2011.8 – 2015.7</div>
+            <div class="timeline-role">清华大学 · 环境学院 + 经管学院</div>
+          </div>
+          <div class="timeline-org">环境工程 学士 + 经济学第二学位 | 北京，中国</div>
+          <p class="timeline-desc">
+            跨学科背景：工程技术与经济学双重视角。
+          </p>
+          <div class="timeline-tags">
+            <span class="tag" style="border-color:rgba(240,180,41,0.25);color:var(--gold)">工学学士</span>
+            <span class="tag" style="border-color:rgba(240,180,41,0.25);color:var(--gold)">经济学双学位</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="portfolio" style="background: linear-gradient(180deg, transparent, var(--bg2) 30%, var(--bg2) 70%, transparent); max-width: 100%; padding: 100px 6vw;">
+    <div style="max-width: 1200px; margin: 0 auto;">
+      <div class="section-header fade-up">
+        <span class="section-label">投资案例</span>
+        <h2 class="section-title">代表性投资项目</h2>
+        <p class="section-desc">专注技术驱动的早期项目，寻找具有重塑产业可能性的新变量。</p>
+      </div>
+
+      <div class="portfolio-grid">
+
+        <!-- MiniMax -->
+        <div class="portfolio-card fade-up">
+          <div class="card-header">
+            <div class="card-icon">🧠</div>
+            <span class="card-stage stage-b">Pre-B → IPO</span>
+          </div>
+          <div class="card-name">MiniMax</div>
+          <p class="card-desc">全球领先通用人工智能科技公司，自研全模态通用大模型。服务覆盖 200+ 国家及地区的 2.12 亿+ 个人用户、100+ 国家及地区的 13 万+ 企业客户与开发者。</p>
+          <div class="card-meta">
+            <span>🗓 2023.11 入局</span>
+            <span>📐 通用大模型</span>
+          </div>
+          <div class="timeline-tags" style="margin-top:14px">
+            <span class="tag">LLM 基础模型</span><span class="tag">全模态</span><span class="tag">港交所上市</span>
+          </div>
+        </div>
+
+        <!-- 长亭科技 -->
+        <div class="portfolio-card fade-up">
+          <div class="card-header">
+            <div class="card-icon">🔒</div>
+            <span class="card-stage stage-a">Series A</span>
+          </div>
+          <div class="card-name">长亭科技（Chaitin）</div>
+          <p class="card-desc">以"AI + 网络安全"为核心战略的智能安全运营解决方案提供商。后续获国家人工智能产业投资基金重点布局，成为其首个 AI 安全投资项目。</p>
+          <div class="card-meta">
+            <span>🗓 2024.4 入局</span>
+            <span>📐 AI 安全</span>
+            <span>📈 国投布局</span>
+          </div>
+          <div class="timeline-tags" style="margin-top:14px">
+            <span class="tag">零信任安全</span><span class="tag">AI 安全运营</span><span class="tag">独角兽</span>
+          </div>
+        </div>
+
+        <!-- 云梧智能 -->
+        <div class="portfolio-card fade-up">
+          <div class="card-header">
+            <div class="card-icon">🌍</div>
+            <span class="card-stage stage-seed">天使轮</span>
+          </div>
+          <div class="card-name">Feeling AI</div>
+          <p class="card-desc">前期深度参与项目孵化并担任首轮机构投资人。以自研 3D Motion 模型为核心，打造动态内容交互产品，与全球用户共同构建多元、自由、开放的互动娱乐内容平台。</p>
+          <div class="card-meta">
+            <span>🗓 2024.10 入局</span>
+            <span>📐 世界模型</span>
+            <span>📈 近亿元融资</span>
+          </div>
+          <div class="timeline-tags" style="margin-top:14px">
+            <span class="tag">3D Motion 模型</span><span class="tag">互动内容</span><span class="tag">深度孵化</span>
+          </div>
+        </div>
+
+        <!-- 灵宇宙 -->
+        <div class="portfolio-card fade-up">
+          <div class="card-header">
+            <div class="card-icon">🏠</div>
+            <span class="card-stage stage-a">Pre-A</span>
+          </div>
+          <div class="card-name">灵宇宙（LingOS）</div>
+          <p class="card-desc">人机交互 AI 硬件赛道代表企业。2025 年推出首款随身 AI 终端"灵宇宙小方机"，依托硬件入口构建全球家庭人机交互系统 LingOS。推动引入滴滴出行、润建股份等重要产业资本支持。</p>
+          <div class="card-meta">
+            <span>🗓 2025.6 入局</span>
+            <span>📐 AI 硬件</span>
+            <span>📈 产业资本加持</span>
+          </div>
+          <div class="timeline-tags" style="margin-top:14px">
+            <span class="tag">AI 终端</span><span class="tag">家庭 OS</span><span class="tag">LingOS</span>
+          </div>
+        </div>
+
+        <!-- 趋境科技 -->
+        <div class="portfolio-card fade-up">
+          <div class="card-header">
+            <div class="card-icon">⚡</div>
+            <span class="card-stage stage-seed">天使+</span>
+          </div>
+          <div class="card-name">趋境科技（Approaching AI）</div>
+          <p class="card-desc">清华大学 MADSys 实验室成果转化项目。核心技术"以存换算 Mooncake"及"异构协同推理架构 Ktransformers"有效降低大模型推理成本，英伟达 Dynamo 推理系统明确借鉴其解耦设计理念。</p>
+          <div class="card-meta">
+            <span>🗓 2025.10 入局</span>
+            <span>📐 AI 基础设施</span>
+            <span>📈 清华系硬核技术</span>
+          </div>
+          <div class="timeline-tags" style="margin-top:14px">
+            <span class="tag">Mooncake 推理架构</span><span class="tag">Ktransformers</span><span class="tag">清华 MADSys</span><span class="tag">NVIDIA 引用</span>
+          </div>
+        </div>
+
+        <!-- 颗粒进化 -->
+        <div class="portfolio-card fade-up">
+          <div class="card-header">
+            <div class="card-icon">🤖</div>
+            <span class="card-stage stage-seed">天使轮</span>
+          </div>
+          <div class="card-name">颗粒进化</div>
+          <p class="card-desc">香港中文大学 T-Stone 机器人研究所孵化企业，专注家庭机器人研发。首款双形态变形清洁机器人 xlean TR1 获 2025 年德国 IFA 展、2026 年 CES 展多项大奖，引领家庭清洁机器人智能化升级。</p>
+          <div class="card-meta">
+            <span>🗓 2025.11 入局</span>
+            <span>📐 家庭机器人</span>
+            <span>📈 IFA / CES 大奖</span>
+          </div>
+          <div class="timeline-tags" style="margin-top:14px">
+            <span class="tag">双形态变形</span><span class="tag">清洁机器人</span><span class="tag">港中文 T-Stone</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- STRATEGY -->
+  <section id="strategy" style="background: linear-gradient(180deg, transparent, var(--bg2) 30%, var(--bg2) 70%, transparent); max-width: 100%; padding: 100px 6vw;">
+    <div style="max-width: 1200px; margin: 0 auto;">
+      <div class="section-header fade-up">
+        <span class="section-label">投资策略</span>
+        <h2 class="section-title">投资哲学与策略心得</h2>
+        <p class="section-desc">寻找 AI 创业与投资的 Plan C。</p>
+      </div>
+
+      <!-- Articles in Strategy -->
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap:32px; margin-top:48px;">
+
+        <a href="https://mp.weixin.qq.com/s/IXfNFjj-22g9pj7jIglOcA" target="_blank" rel="noopener"
+           style="text-decoration:none; color:inherit;">
+          <div class="portfolio-card fade-up" style="cursor:pointer; transition:transform 0.3s ease, box-shadow 0.3s ease;"
+               onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 12px 40px rgba(59,139,255,0.15)'"
+               onmouseout="this.style.transform='none'; this.style.boxShadow=''">
+            <div class="card-header">
+              <div class="card-icon">🧭</div>
+              <span class="card-stage stage-b">公众号 · SuperChris.AI</span>
+            </div>
+            <div class="card-name">寻找 AI 创业与投资的 Plan C</div>
+            <p class="card-desc">
+              传统投资逻辑在 AI 领域已失效。从"挑选者"转变为"共建者"——
+              发起 C Engine AI 孵化器，做创业者的第一个合伙人，陪伴企业从 -1 到 0，
+              从 0 到 1，从 1 到 100。AI 是中国少有的 0→1 技术创新机会。
+            </p>
+            <div class="card-meta">
+              <span>📝 投资方法论</span>
+              <span>🔗 AI 孵化器</span>
+              <span>➡️ 阅读全文 →</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://mp.weixin.qq.com/s/Y1D126kQg9OI9_p_AGrSKg" target="_blank" rel="noopener"
+           style="text-decoration:none; color:inherit;">
+          <div class="portfolio-card fade-up" style="cursor:pointer; transition:transform 0.3s ease, box-shadow 0.3s ease;"
+               onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 12px 40px rgba(59,139,255,0.15)'"
+               onmouseout="this.style.transform='none'; this.style.boxShadow=''">
+            <div class="card-header">
+              <div class="card-icon">🔬</div>
+              <span class="card-stage stage-a">公众号 · SuperChris.AI</span>
+            </div>
+            <div class="card-name">中国有没有 Neolab 生存的土壤？</div>
+            <p class="card-desc">
+              恰恰是当下，恰恰是在中国，Neolab 迎来了它最好的时代。
+              探讨 Venture in the Loop 的投资理念：投资人深度参与技术探索，
+              与研究者形成双向飞轮，陪伴那些"看起来不适合创业"的研究者走出新路。
+            </p>
+            <div class="card-meta">
+              <span>📝 前沿技术投资</span>
+              <span>🔗 Neolab 模式</span>
+              <span>➡️ 阅读全文 →</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+
+      <div class="quote-block fade-up" style="margin-top: 56px;">
+        <p class="quote-text">
+          "这是一个最好的时代，也是一个最坏的时代。对于那些真正热爱技术的人来说，没有比现在更好的时机了。让我们一起，在无人区里，走出一条属于中国 AI 的新路径。"
+        </p>
+        <div class="quote-author">— Zhang Chen（张辰）投资笔记</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section id="insights">
+    <div class="section-header fade-up" style="text-align:center;">
+      <span class="section-label">投资思考与行业洞察</span>
+      <h2 class="section-title">持续更新中</h2>
+      <p class="section-desc" style="margin-left:auto;margin-right:auto;">欢迎催稿，欢迎讨论。</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-inner fade-up">
+      <h2 class="contact-title">一起探索下一个十年</h2>
+      <p class="contact-desc">
+        如果你正在构建 AI、机器人或智能硬件领域的颠覆性技术与产品，欢迎随时与我联系。
+      </p>
+      <div class="contact-links">
+        <a href="mailto:chrisz@chengwei.com" class="contact-link">
+          <span>✉️</span> chrisz@chengwei.com
+        </a>
+        <a href="#" class="contact-link">
+          <span>📱</span> 微信: chrisz6523
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>© 2026 Zhang Chen（张辰）. All rights reserved.</span>
+    <span>成为资本（Chengwei Capital）</span>
+  </footer>
+
+  <script>
+    // Intersection Observer for fade-up animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+    // Stagger cards
+    document.querySelectorAll('.portfolio-card, .insight-card').forEach((card, i) => {
+      card.style.transitionDelay = `${(i % 3) * 0.1}s`;
+    });
+
+    // Smooth active nav link
+    const sections = document.querySelectorAll('section[id], div[id]');
+    const navLinks = document.querySelectorAll('.nav-links a');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 80;
+        if (window.scrollY >= sectionTop) current = section.getAttribute('id');
+      });
+      navLinks.forEach(link => {
+        link.style.color = link.getAttribute('href') === '#' + current ? 'var(--text)' : '';
+      });
+    });
+  </script>
+</body>
+</html>
